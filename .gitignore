@@ -1,0 +1,17 @@
+/.gradle/
+/build/
+/out/
+/bin/
+/run/
+/logs/
+/net/
+/remappedSrcMojang/
+/replaymod_tree.txt
+/.idea/
+.*-backup-*/
+.*handoff*/
+*.iml
+*.log
+*.part
+*.tmp
+hs_err_pid*

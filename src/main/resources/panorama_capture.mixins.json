@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "kr.playcity.panorama.mixin",
+  "client": [
+    "CameraMixin",
+    "DebugRendererMixin",
+    "GameRendererAccessor",
+    "GameRendererMixin",
+    "GameMenuScreenMixin",
+    "GameOptionsMixin",
+    "MinecraftClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
