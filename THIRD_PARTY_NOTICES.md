@@ -10,10 +10,6 @@ bootstrap reproducible project builds:
 
 - `gradlew`
 - `gradlew.bat`
-- `gradle/wrapper/gradle-cli.jar`
-- `gradle/wrapper/gradle-client-services.jar`
-- `gradle/wrapper/gradle-files.jar`
-- `gradle/wrapper/gradle-wrapper-shared.jar`
 - `gradle/wrapper/gradle-wrapper.jar`
 
 Gradle is licensed under the Apache License, Version 2.0. Its license and
